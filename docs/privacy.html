@@ -8,44 +8,47 @@
 </head>
 <body style="font-family:Arial;max-width:850px;margin:35px auto;padding:20px;line-height:1.7;color:#222">
 <h1>NEXUS BOOST Privacy Policy</h1>
-<p>Effective date: December 6, 2026</p>
+<p>Effective date: December 8, 2026</p>
 <p>This policy explains how NEXUS BOOST handles information when you use the application.</p>
 
 <h2>Information We Handle</h2>
 <ul>
 <li><strong>Account information:</strong> Your email address and account identifier when you register, sign in or use account-related features.</li>
-<li><strong>Cloud backup information:</strong> App data synchronized to your account, which may include saved game names, profiles and sensitivity settings.</li>
-<li><strong>Local app information:</strong> Preferences, boost checklist items, training sessions and learning feedback stored on your device.</li>
-<li><strong>Device information:</strong> Basic device and system information displayed locally inside the app. This information is not necessarily transmitted to our servers.</li>
-<li><strong>Bug reports:</strong> If you submit a bug report, the app sends the selected category, the description you provide and your device/browser User-Agent information. Do not include passwords or other sensitive information in a report.</li>
+<li><strong>Authentication credentials:</strong> Your password is transmitted to Supabase Auth over HTTPS during account registration, login and password updates. It is not included in the app's cloud backup data.</li>
+<li><strong>Cloud backup information:</strong> When you use account features, app data may be synchronized with your account. This can include sensitivity settings, saved game information, profile names and configurations, the active profile, active game and app version.</li>
+<li><strong>Local app information:</strong> Preferences, boost checklist items, training sessions and learning feedback stored on your device. Local-only information is not necessarily uploaded to our servers.</li>
+<li><strong>Device information:</strong> Basic device and system information displayed locally inside the app. This information is not necessarily transmitted to our servers. If you submit a bug report, your device/browser User-Agent or platform information is also sent with the report.</li>
+<li><strong>Bug reports:</strong> If you submit a report, the app sends the selected category, the description you provide and your device/browser User-Agent or platform information.</li>
 </ul>
 
 <h2>How Information Is Used</h2>
-<p>Information is used to provide account authentication, cloud backup and synchronization, app functionality, and to investigate technical problems reported by users. We do not intentionally sell personal information.</p>
+<p>Information is used to provide account authentication, account management, cloud backup and synchronization, app functionality, abuse prevention and investigation of technical problems reported by users. We do not intentionally sell personal information.</p>
 
 <h2>Bug Reports, IP Hashing and Retention</h2>
-<p>Bug reports can be submitted without signing in. A report may contain its category, your description, platform/User-Agent information and a timestamp.</p>
-<p>To help prevent abuse and enforce submission limits, the server processes the request's IP address to generate a keyed HMAC-SHA256 hash. The bug report database stores this hash rather than the raw IP address. Hosting and infrastructure providers may still process network information, including IP addresses, as part of delivering their services.</p>
+<p>Bug reports can be submitted without signing in. A report may contain its category, your description, platform/User-Agent information and a timestamp. Do not include passwords or other sensitive information in a report.</p>
+<p>To help prevent abuse and enforce submission limits, the server processes the request's IP address to generate a keyed HMAC-SHA256 hash. The bug report database stores this hash rather than the raw IP address. The hash is pseudonymous information used for rate limiting. Hosting and infrastructure providers may also process technical request metadata, which can include IP addresses, User-Agent headers and country-level network information, depending on the service and request.</p>
 <p>Bug reports are retained for up to 90 days from submission and are scheduled for automatic deletion after that period. A limit of five reports per IP hash per hour is used to reduce abuse.</p>
 <p>Bug reports are not linked to your NEXUS BOOST account. Therefore, deleting your account does not immediately delete previously submitted bug reports; they remain subject to the 90-day retention period.</p>
 
-<h2>Third-Party Services</h2>
+<h2>Third-Party Services and Processing</h2>
 <ul>
-<li><strong>Supabase:</strong> Provides authentication, cloud database and server-side functions used by the app.</li>
+<li><strong>Supabase:</strong> Provides authentication, cloud database and server-side functions used by the app. For project data processed on our instructions, Supabase acts as a service provider/data processor under its applicable data processing terms.</li>
+<li><strong>Authorized subprocessors:</strong> Supabase may use authorized subprocessors to help provide its services, subject to its applicable contractual terms.</li>
+<li><strong>Supabase's own-purpose processing:</strong> Supabase may separately process certain information for its own purposes, such as service administration or operational telemetry, under its own applicable privacy notices and terms.</li>
 <li><strong>Supabase JavaScript library:</strong> The library is bundled locally with the app and is not loaded from jsDelivr.</li>
-<li><strong>Hosting and network infrastructure:</strong> May process technical request information when providing the app's online services.</li>
+<li><strong>Hosting and network infrastructure:</strong> Providers may process technical request information when delivering online services.</li>
 </ul>
-<p>These providers process information as needed to deliver their services and are subject to their own policies and terms.</p>
+<p>These services process information as needed for their respective roles and under their applicable terms and privacy notices.</p>
 
 <h2>Advertising and Analytics</h2>
 <p>As of the effective date of this policy, the app does not intentionally include advertising or analytics SDKs.</p>
 
 <h2>Storage and Security</h2>
-<p>Some app information is stored locally on your device. Account and cloud backup information is stored using Supabase. Bug reports are stored separately from account data. We use access controls and other reasonable security measures, but no method of storage or transmission can be guaranteed to be completely secure.</p>
+<p>Some app information is stored locally on your device. Account and cloud backup information is stored using Supabase. Cloud backup data is associated with your account and is deleted from the app's account database when account deletion succeeds. Bug reports are stored separately from account data. Infrastructure providers may retain technical logs under their applicable service and plan retention rules; we do not state a single fixed retention period for all provider logs. We use access controls and other reasonable security measures, but no method of storage or transmission can be guaranteed to be completely secure.</p>
 
 <h2>Account Deletion</h2>
 <p>You can request account deletion through the Account section of the app. When deletion succeeds, the associated Supabase account and its cloud data are deleted, and NEXUS BOOST local storage on the device used for the deletion is cleared.</p>
-<p>Local information on other devices is not automatically cleared by deleting the account. Previously submitted bug reports are not account-linked and are retained only according to the 90-day retention period described above.</p>
+<p>Local information on other devices is not automatically cleared by deleting the account. Previously submitted bug reports are not account-linked and are retained only according to the 90-day retention period described above. Provider-held technical logs may remain subject to the provider's applicable retention rules.</p>
 <p>See our <a href="delete-account.html">Account Deletion instructions</a>.</p>
 
 <h2>Children's Privacy</h2>
